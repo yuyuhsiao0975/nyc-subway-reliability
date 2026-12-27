@@ -1,0 +1,5 @@
+rule,segment,paired,mean_saved_min,win
+end_to_end,all,110338,1.36815739,0.76832098
+end_to_end,weekday_08,5801,2.31143481,0.89536287
+intermediate_screen,all,110331,1.36887970,0.76836972
+intermediate_screen,weekday_08,5801,2.31143481,0.89536287

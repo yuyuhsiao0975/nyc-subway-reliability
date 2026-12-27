@@ -1,0 +1,141 @@
+date,no_board,no_96_arrival,no_connection,both_finals_missing,local_missing,transfer_missing,paired,unresolved,paired_rate,local_valid,via_valid,weekend,source_url,note,cause
+2026-08-03,0,23,0,0,7,0,930,30,0.96875000,930,937,0,https://data.ny.gov/resource/7kct-peq7.json?alert_id=535387,MTA alert at 15:51 · Some downtown 1 trips were scheduled to end at Times Sq or Chambers St.,unknown
+2026-08-04,0,11,0,0,7,6,936,24,0.97500000,951,943,0,,,unknown
+2026-08-05,0,39,0,0,0,0,921,39,0.95937500,927,921,0,,,unknown
+2026-08-06,0,10,0,0,0,30,920,40,0.95833333,950,920,0,https://data.ny.gov/resource/7kct-peq7.json?alert_id=536402,MTA alert at 16:08 · Downtown 1 delays followed a door issue at Columbus Circle.,unknown
+2026-08-07,0,0,0,0,13,0,947,13,0.98645833,947,960,0,,,unknown
+2026-08-08,0,0,0,0,37,6,917,43,0.95520833,923,954,1,https://data.ny.gov/resource/umx2-k5hm.json?go_id=202615060,MTA order 202615060 · Switch work near Chambers St. Times Sq and Penn Station are listed as affected.,unknown
+2026-08-09,0,0,0,0,35,0,925,35,0.96354167,925,960,1,https://data.ny.gov/resource/umx2-k5hm.json?go_id=202615060,MTA order 202615060 · Switch work near Chambers St. Times Sq and Penn Station are listed as affected.,unknown
+2026-08-10,0,4,0,0,0,14,942,18,0.98125000,956,942,0,https://data.ny.gov/resource/7kct-peq7.json?alert_id=537728,MTA alert at 19:27 · Downtown 2/3 delays followed a car removal at Times Sq.,unknown
+2026-08-11,0,0,0,0,8,5,947,13,0.98645833,952,955,0,https://data.ny.gov/resource/7kct-peq7.json?alert_id=537849,MTA alert at 06:36 · A power interruption affected the 1/2/3 in both directions near Times Sq.,unknown
+2026-08-12,0,5,0,0,5,0,950,10,0.98958333,950,955,0,https://data.ny.gov/resource/7kct-peq7.json?alert_id=538242,MTA alert at 10:30 · Some downtown 2 trains diverted to the 5 during inspections.,unknown
+2026-08-13,0,5,0,7,6,37,905,55,0.94270833,947,911,0,https://data.ny.gov/resource/7kct-peq7.json?alert_id=538564,MTA alert at 11:33 · A power interruption near Times Sq held 1/2/3 service in both directions.,unknown
+2026-08-14,0,22,0,0,0,8,930,30,0.96875000,943,930,0,https://data.ny.gov/resource/7kct-peq7.json?alert_id=538878,MTA alert at 07:39 · Police activity at 96 St delayed downtown 1 service.,unknown
+2026-08-15,0,0,0,0,10,0,950,10,0.98958333,950,960,1,https://data.ny.gov/resource/umx2-k5hm.json?go_id=202615108,MTA order 202615108 · Switch work north of Chambers St. Times Sq and Penn Station are listed as affected.,unknown
+2026-08-16,0,0,0,0,29,0,931,29,0.96979167,931,960,1,https://data.ny.gov/resource/umx2-k5hm.json?go_id=202615108,MTA order 202615108 · Switch work north of Chambers St. Times Sq and Penn Station are listed as affected.,unknown
+2026-08-17,0,0,0,0,0,0,960,0,1.00000000,960,960,0,https://data.ny.gov/resource/7kct-peq7.json?alert_id=539830,MTA alert at 17:09 · Downtown 1 delays followed a door issue at Penn Station.,no gaps
+2026-08-18,0,0,0,0,10,4,946,14,0.98541667,950,956,0,,,unknown
+2026-08-19,0,0,0,0,4,5,951,9,0.99062500,956,955,0,https://data.ny.gov/resource/7kct-peq7.json?alert_id=540296,MTA alert at 09:45 · A brake investigation near Times Sq delayed downtown 2/3 service.,unknown
+2026-08-20,0,76,0,4,17,4,859,101,0.89479167,863,876,0,https://data.ny.gov/resource/7kct-peq7.json?alert_id=540765,MTA alert at 18:39 · The 1 ran express between 96 St and 72 St in both directions.,unknown
+2026-08-21,0,10,0,5,0,0,945,15,0.98437500,945,945,0,https://data.ny.gov/resource/7kct-peq7.json?alert_id=540981,MTA alert at 09:02 · An investigation at 96 St delayed downtown 1 service.,unknown
+2026-08-22,0,0,0,6,19,10,925,35,0.96354167,935,944,1,https://data.ny.gov/resource/7kct-peq7.json?alert_id=541270,MTA alert at 06:08 · Downtown 2/3 trains made local stops between 96 St and 72 St.,unknown
+2026-08-23,0,0,0,0,0,0,960,0,1.00000000,960,960,1,https://data.ny.gov/resource/7kct-peq7.json?alert_id=541453,MTA alert at 07:13 · Downtown 2 delays followed a train movement at 96 St.,no gaps
+2026-08-24,0,0,0,0,9,20,931,29,0.96979167,951,940,0,https://data.ny.gov/resource/7kct-peq7.json?alert_id=541732,MTA alert at 13:50 · Some downtown 1 trips were scheduled to terminate at 137 St. Some downtown 2 trips diverted to the 5.,unknown
+2026-08-25,0,16,0,0,54,0,890,70,0.92708333,890,944,0,https://data.ny.gov/resource/7kct-peq7.json?alert_id=541981,MTA alert at 10:45 · The downtown 1 ran express between 72 St and Times Sq.,unknown
+2026-08-26,0,9,0,0,10,0,941,19,0.98020833,950,951,0,,,unknown
+2026-08-27,0,13,0,0,0,6,941,19,0.98020833,947,941,0,,,unknown
+2026-08-28,0,0,0,0,35,0,925,35,0.96354167,925,960,0,,,unknown
+2026-08-29,0,32,0,0,15,0,913,47,0.95104167,913,928,1,https://data.ny.gov/resource/7kct-peq7.json?alert_id=543249,MTA alert at 07:25 · A signal issue near 72 St delayed downtown 2/3 service.,unknown
+2026-08-30,0,0,0,0,13,0,947,13,0.98645833,947,960,1,,,unknown
+2026-08-31,0,0,0,0,9,0,951,9,0.99062500,951,960,0,https://data.ny.gov/resource/7kct-peq7.json?alert_id=543917,MTA alert at 20:35 · The 2 diverted to the 5. The 3 was suspended north of 96 St.,unknown
+2026-09-01,0,0,0,0,0,0,960,0,1.00000000,960,960,0,https://data.ny.gov/resource/7kct-peq7.json?alert_id=544049,"MTA alert at 09:41 · The downtown 1 ran express between 145 St and 96 St, bypassing the study origins.",no gaps
+2026-09-02,0,7,0,0,0,0,953,7,0.99270833,960,953,0,https://data.ny.gov/resource/7kct-peq7.json?alert_id=544480,MTA alert at 15:07 · Downtown 2 service shifted to the 5 between 149 St and Nevins St.,unknown
+2026-09-03,0,0,0,10,4,7,939,21,0.97812500,946,943,0,https://data.ny.gov/resource/7kct-peq7.json?alert_id=544689,MTA alert at 07:47 · Downtown 2/3 trains made local stops between 96 St and 72 St.,unknown
+2026-09-04,0,0,0,0,0,22,938,22,0.97708333,960,938,0,https://data.ny.gov/resource/7kct-peq7.json?alert_id=545014,MTA alert at 07:33 · Some downtown 2 trips diverted to the 5 during a signal issue.,unknown
+2026-09-05,0,10,0,0,8,0,942,18,0.98125000,942,950,1,https://data.ny.gov/resource/7kct-peq7.json?alert_id=545394,MTA alert at 13:49 · Downtown 1 delays followed a door issue at 96 St.,unknown
+2026-09-06,0,3,0,0,0,0,957,3,0.99687500,960,957,1,https://data.ny.gov/resource/7kct-peq7.json?alert_id=545494,MTA alert at 08:40 · A door problem at Penn Station changed downtown 2/3 stopping patterns south of the station.,unknown
+2026-09-07,0,0,0,0,0,8,952,8,0.99166667,960,952,0,https://data.ny.gov/resource/7kct-peq7.json?alert_id=545701,MTA alert at 09:28 · The 2/3 made local stops between 96 St and Penn Station in both directions.,unknown
+2026-09-08,0,0,0,0,22,0,938,22,0.97708333,938,960,0,,,unknown
+2026-09-09,0,0,0,0,2,0,958,2,0.99791667,958,960,0,,,unknown
+2026-09-10,0,0,0,0,27,0,933,27,0.97187500,933,960,0,https://data.ny.gov/resource/7kct-peq7.json?alert_id=546645,MTA alert at 17:31 · Downtown 2/3 trains made local stops between 96 St and 72 St.,unknown
+2026-09-11,0,5,0,0,11,4,940,20,0.97916667,949,951,0,https://data.ny.gov/resource/7kct-peq7.json?alert_id=547039,MTA alert at 19:27 · Both directions of the 1 were delayed. Some downtown 2 trains diverted to the 5.,unknown
+2026-09-12,900,0,0,0,0,0,60,900,0.06250000,60,60,1,https://data.ny.gov/resource/umx2-k5hm.json?go_id=202615332,"MTA order 202615332 · Shielding work at 125 St. All four study origins, including Columbia, are listed as affected.",unknown
+2026-09-13,785,11,0,0,0,0,164,796,0.17083333,164,164,1,https://data.ny.gov/resource/umx2-k5hm.json?go_id=202615332,"MTA order 202615332 · Shielding work at 125 St. All four study origins, including Columbia, are listed as affected.",unknown
+2026-09-14,0,34,0,0,45,0,881,79,0.91770833,881,926,0,https://data.ny.gov/resource/7kct-peq7.json?alert_id=547697,MTA alert at 11:32 · Some downtown 3 trains made local stops south of 96 St.,unknown
+2026-09-15,0,40,0,0,0,3,917,43,0.95520833,923,917,0,https://data.ny.gov/resource/7kct-peq7.json?alert_id=547973,MTA alert at 09:09 · A track intrusion near Cathedral Pkwy delayed the 1 in both directions.,unknown
+2026-09-16,0,26,0,0,28,0,906,54,0.94375000,911,934,0,https://data.ny.gov/resource/7kct-peq7.json?alert_id=548435,MTA alert at 17:48 · Both directions of the 1 were delayed. Some downtown 2 trains diverted to the 5.,unknown
+2026-09-17,0,20,0,0,16,7,917,43,0.95520833,924,933,0,https://data.ny.gov/resource/7kct-peq7.json?alert_id=548685,MTA alert at 12:58 · Downtown 2/3 trains made local stops between Times Sq and Chambers St.,unknown
+2026-09-18,0,0,0,0,12,7,941,19,0.98020833,948,953,0,,,unknown
+2026-09-19,960,0,0,0,0,0,0,960,0.00000000,0,0,1,https://data.ny.gov/resource/umx2-k5hm.json?go_id=202615397,"MTA order 202615397 · Survey at 125 St. All four study origins, including Columbia, are listed as affected.",unknown
+2026-09-20,784,0,0,0,0,0,176,784,0.18333333,176,176,1,https://data.ny.gov/resource/umx2-k5hm.json?go_id=202615397,"MTA order 202615397 · Survey at 125 St. All four study origins, including Columbia, are listed as affected.",unknown
+2026-09-21,0,0,0,0,5,0,955,5,0.99479167,955,960,0,,,unknown
+2026-09-22,0,0,0,0,0,17,943,17,0.98229167,960,943,0,,,unknown
+2026-09-23,0,0,0,0,30,19,911,49,0.94895833,930,941,0,https://data.ny.gov/resource/7kct-peq7.json?alert_id=550400,MTA alert at 13:07 · A signal issue at 96 St delayed downtown 2/3 service.,unknown
+2026-09-24,0,36,0,4,7,23,890,70,0.92708333,913,897,0,https://data.ny.gov/resource/7kct-peq7.json?alert_id=550907,MTA alert at 18:46 · Downtown 2/3 trains made local stops between 72 St and Times Sq. Downtown 1 delays were also reported.,unknown
+2026-09-25,0,0,0,0,14,7,939,21,0.97812500,946,953,0,https://data.ny.gov/resource/7kct-peq7.json?alert_id=551199,MTA alert at 17:18 · Some downtown 2/3 trains made local stops between 96 St and Chambers St.,unknown
+2026-09-26,490,0,0,0,14,0,456,504,0.47500000,456,470,1,https://data.ny.gov/resource/umx2-k5hm.json?go_id=202615650,MTA order 202615650 · Shielding work on the 1 at 125 St. No affected station list is supplied.,unknown
+2026-09-27,0,0,0,0,17,5,938,22,0.97708333,943,955,1,https://data.ny.gov/resource/umx2-k5hm.json?go_id=202615650,MTA order 202615650 · Shielding work on the 1 at 125 St. No affected station list is supplied.,unknown
+2026-09-28,0,0,0,8,9,26,917,43,0.95520833,943,926,0,,,unknown
+2026-09-29,0,0,0,0,0,0,960,0,1.00000000,960,960,0,https://data.ny.gov/resource/7kct-peq7.json?alert_id=552281,MTA alert at 12:49 · Downtown 1 delays followed a brake activation at 96 St.,no gaps
+2026-09-30,0,25,0,0,23,0,912,48,0.95000000,924,935,0,https://data.ny.gov/resource/7kct-peq7.json?alert_id=552676,MTA alert at 19:31 · Downtown 1 delays followed police activity at 96 St.,unknown
+2026-10-01,0,0,0,0,28,7,925,35,0.96354167,932,953,0,,,unknown
+2026-10-02,0,33,0,0,17,5,905,55,0.94270833,910,922,0,https://data.ny.gov/resource/7kct-peq7.json?alert_id=553380,MTA alert at 19:03 · A door issue at 86 St delayed downtown 1 service.,unknown
+2026-10-03,960,0,0,0,0,0,0,960,0.00000000,0,0,1,https://data.ny.gov/resource/umx2-k5hm.json?go_id=202615640,"MTA order 202615640 · Shielding work at 125 St. All four study origins, including Columbia, are listed as affected.",unknown
+2026-10-04,689,0,0,0,0,0,271,689,0.28229167,271,271,1,https://data.ny.gov/resource/umx2-k5hm.json?go_id=202615640,"MTA order 202615640 · Shielding work at 125 St. All four study origins, including Columbia, are listed as affected.",unknown
+2026-10-05,0,0,0,0,35,15,910,50,0.94791667,925,945,0,https://data.ny.gov/resource/7kct-peq7.json?alert_id=553970,MTA alert at 07:45 · Downtown 2 service shifted to the 5 and downtown 3 service was delayed.,unknown
+2026-10-06,10,33,4,32,26,4,851,109,0.88645833,866,877,0,https://data.ny.gov/resource/7kct-peq7.json?alert_id=554639,MTA alert at 21:50 · A brake investigation at 103 St delayed downtown 1 service.,unknown
+2026-10-07,25,105,0,49,38,6,737,223,0.76770833,743,775,0,,,unknown
+2026-10-08,10,12,15,19,34,0,870,90,0.90625000,870,904,0,,,unknown
+2026-10-09,9,27,6,11,14,0,893,67,0.93020833,893,907,0,https://data.ny.gov/resource/7kct-peq7.json?alert_id=555662,MTA alert at 20:19 · Downtown 2/3 trains made local stops between 96 St and 72 St.,unknown
+2026-10-10,960,0,0,0,0,0,0,960,0.00000000,0,0,1,https://data.ny.gov/resource/umx2-k5hm.json?go_id=202615645,"MTA order 202615645 · Shielding work at 125 St. All four study origins, including Columbia, are listed as affected.",unknown
+2026-10-11,785,0,0,0,0,0,175,785,0.18229167,175,175,1,https://data.ny.gov/resource/umx2-k5hm.json?go_id=202615645,"MTA order 202615645 · Shielding work at 125 St. All four study origins, including Columbia, are listed as affected.",unknown
+2026-10-12,0,21,0,0,37,4,898,62,0.93541667,902,935,0,https://data.ny.gov/resource/7kct-peq7.json?alert_id=556407,"MTA alert at 19:35 · The downtown 1 ran express between 137 St and 96 St, bypassing the study origins.",unknown
+2026-10-13,0,11,0,0,7,0,942,18,0.98125000,942,949,0,,,unknown
+2026-10-14,0,8,0,0,12,5,935,25,0.97395833,940,947,0,https://data.ny.gov/resource/7kct-peq7.json?alert_id=556982,MTA alert at 18:59 · Downtown 1 trips ran express south of Times Sq or Penn Station. Some downtown 2 trips diverted to the 5.,unknown
+2026-10-15,0,11,0,0,30,0,919,41,0.95729167,919,949,0,,,unknown
+2026-10-16,0,0,0,0,33,0,927,33,0.96562500,927,960,0,,,unknown
+2026-10-17,0,19,0,0,23,16,902,58,0.93958333,918,925,1,https://data.ny.gov/resource/7kct-peq7.json?alert_id=557813,MTA alert at 07:42 · A door issue at Penn Station changed downtown 2/3 stopping patterns south of the station.,unknown
+2026-10-18,0,8,0,0,0,0,952,8,0.99166667,960,952,1,,,unknown
+2026-10-19,0,12,0,0,41,14,893,67,0.93020833,907,934,0,https://data.ny.gov/resource/7kct-peq7.json?alert_id=558316,MTA alert at 13:46 · The downtown 1 ran express between 96 St and 72 St.,unknown
+2026-10-20,0,0,0,0,8,0,952,8,0.99166667,952,960,0,,,unknown
+2026-10-21,0,45,0,0,29,12,874,86,0.91041667,920,903,0,https://data.ny.gov/resource/7kct-peq7.json?alert_id=558871,"MTA alert at 11:25 · The downtown 1 ran express between 137 St and 96 St, bypassing the study origins.",unknown
+2026-10-22,0,33,0,0,12,0,915,45,0.95312500,915,927,0,https://data.ny.gov/resource/7kct-peq7.json?alert_id=559326,"MTA alert at 16:47 · The downtown 1 ran express between 137 St and 96 St, bypassing the study origins.",unknown
+2026-10-23,0,12,0,0,16,0,932,28,0.97083333,938,948,0,,,unknown
+2026-10-24,444,0,0,0,16,0,500,460,0.52083333,500,516,1,https://data.ny.gov/resource/umx2-k5hm.json?go_id=202615846,MTA order 202615846 · Demolition and removal work on the 1 at 125 St. No affected station list is supplied.,unknown
+2026-10-25,0,0,0,0,0,0,960,0,1.00000000,960,960,1,https://data.ny.gov/resource/umx2-k5hm.json?go_id=202615846,MTA order 202615846 · Demolition and removal work on the 1 at 125 St. No affected station list is supplied.,no gaps
+2026-10-26,0,8,0,0,31,0,921,39,0.95937500,921,952,0,https://data.ny.gov/resource/7kct-peq7.json?alert_id=560294,MTA alert at 14:05 · The downtown 1 ran express between 72 St and Times Sq.,unknown
+2026-10-27,0,13,0,0,23,0,924,36,0.96250000,924,947,0,https://data.ny.gov/resource/7kct-peq7.json?alert_id=560551,MTA alert at 08:40 · A train removal at Times Sq delayed downtown 1 service.,unknown
+2026-10-28,0,11,0,0,14,0,935,25,0.97395833,939,949,0,https://data.ny.gov/resource/7kct-peq7.json?alert_id=560853,MTA alert at 08:18 · The downtown 1 ran express between 96 St and 72 St. Delays were expected on the downtown 2/3.,unknown
+2026-10-29,0,0,0,0,13,0,947,13,0.98645833,947,960,0,,,unknown
+2026-10-30,0,0,0,0,31,11,918,42,0.95625000,929,949,0,https://data.ny.gov/resource/7kct-peq7.json?alert_id=561547,MTA alert at 09:33 · The downtown 1 ran express between 72 St and Times Sq.,unknown
+2026-10-31,960,0,0,0,0,0,0,960,0.00000000,0,0,1,https://data.ny.gov/resource/umx2-k5hm.json?go_id=202615842,"MTA order 202615842 · Concrete demolition and steel repairs. All four study origins, including Columbia, are listed as affected.",unknown
+2026-11-01,960,0,0,0,0,0,0,960,0.00000000,0,0,1,https://data.ny.gov/resource/umx2-k5hm.json?go_id=202615842,"MTA order 202615842 · Concrete demolition and steel repairs. All four study origins, including Columbia, are listed as affected.",unknown
+2026-11-02,0,0,0,0,0,0,960,0,1.00000000,960,960,0,,,no gaps
+2026-11-03,0,9,0,0,0,0,951,9,0.99062500,954,951,0,,,unknown
+2026-11-04,0,6,0,0,27,0,927,33,0.96562500,927,954,0,,,unknown
+2026-11-05,0,0,0,0,20,5,935,25,0.97395833,940,955,0,https://data.ny.gov/resource/7kct-peq7.json?alert_id=563417,MTA alert at 17:59 · Both directions of the 1/2/3 were delayed following track work near 96 St.,unknown
+2026-11-06,0,0,0,0,14,0,946,14,0.98541667,946,960,0,https://data.ny.gov/resource/7kct-peq7.json?alert_id=563601,MTA alert at 08:21 · A track intrusion at Times Sq delayed downtown 1 service.,unknown
+2026-11-07,900,60,0,0,0,0,0,960,0.00000000,60,0,1,https://data.ny.gov/resource/7kct-peq7.json?alert_id=563977,MTA alert at 16:26 · Both directions of the 1/2/3 were delayed following signal work near 96 St.,unknown
+2026-11-08,960,0,0,0,0,0,0,960,0.00000000,0,0,1,https://data.ny.gov/resource/7kct-peq7.json?alert_id=564162,MTA alert at 13:01 · A door issue at 79 St delayed downtown 1 service.,unknown
+2026-11-09,0,6,0,0,25,0,929,31,0.96770833,929,954,0,https://data.ny.gov/resource/7kct-peq7.json?alert_id=564462,MTA alert at 17:16 · An investigation at Penn Station delayed downtown 2/3 service.,unknown
+2026-11-10,0,0,0,0,22,0,938,22,0.97708333,938,960,0,https://data.ny.gov/resource/7kct-peq7.json?alert_id=564690,MTA alert at 10:28 · A brake investigation at Columbus Circle delayed downtown 1 service.,unknown
+2026-11-11,0,0,0,0,9,0,951,9,0.99062500,951,960,0,https://data.ny.gov/resource/7kct-peq7.json?alert_id=564933,MTA alert at 07:46 · A signal issue near Times Sq delayed downtown 2/3 service.,unknown
+2026-11-12,0,0,0,0,33,0,927,33,0.96562500,927,960,0,https://data.ny.gov/resource/7kct-peq7.json?alert_id=565195,MTA alert at 08:35 · Downtown 1 delays followed a mechanical issue at Times Sq.,unknown
+2026-11-13,0,0,0,0,19,0,941,19,0.98020833,941,960,0,https://data.ny.gov/resource/7kct-peq7.json?alert_id=565661,MTA alert at 09:46 · Downtown 1 delays followed a passenger assistance call at Penn Station.,unknown
+2026-11-14,452,0,0,432,0,76,0,960,0.00000000,76,0,1,https://data.ny.gov/resource/umx2-k5hm.json?go_id=202615936,"MTA order 202615936 · Conduit, sump and concrete work. The order names 79 St and 86 St, downstream of Columbia.",unknown
+2026-11-15,240,0,0,623,8,8,81,879,0.08437500,89,89,1,https://data.ny.gov/resource/umx2-k5hm.json?go_id=202615936,"MTA order 202615936 · Conduit, sump and concrete work. The order names 79 St and 86 St, downstream of Columbia.",unknown
+2026-11-16,0,7,0,0,28,0,925,35,0.96354167,925,953,0,https://data.ny.gov/resource/7kct-peq7.json?alert_id=566479,MTA alert at 10:43 · A door issue at Penn Station changed downtown 2/3 stopping patterns south of the station.,unknown
+2026-11-17,0,4,0,0,13,0,943,17,0.98229167,943,956,0,,,unknown
+2026-11-18,0,0,0,0,62,2,896,64,0.93333333,898,958,0,https://data.ny.gov/resource/7kct-peq7.json?alert_id=567108,MTA alert at 08:37 · Downtown 2/3 delays followed a car removal at Penn Station.,unknown
+2026-11-19,0,0,0,6,50,11,893,67,0.93020833,904,943,0,https://data.ny.gov/resource/7kct-peq7.json?alert_id=567509,MTA alert at 09:40 · The downtown 1 ran express between Times Sq and 14 St.,unknown
+2026-11-20,0,7,0,0,7,0,946,14,0.98541667,953,953,0,,,unknown
+2026-11-21,0,0,0,822,5,8,125,835,0.13020833,133,130,1,https://data.ny.gov/resource/umx2-k5hm.json?go_id=202615976,MTA order 202615976 · Conduit and pump room work. The order lists five local stations between 96 St and Times Sq.,unknown
+2026-11-22,51,0,0,782,17,17,93,867,0.09687500,110,110,1,https://data.ny.gov/resource/umx2-k5hm.json?go_id=202615976,MTA order 202615976 · Conduit and pump room work. The order lists five local stations between 96 St and Times Sq.,unknown
+2026-11-23,0,0,0,0,17,9,934,26,0.97291667,943,951,0,https://data.ny.gov/resource/7kct-peq7.json?alert_id=568682,MTA alert at 18:40 · Downtown 1 delays followed a signal issue near Penn Station.,unknown
+2026-11-24,0,12,0,0,35,5,908,52,0.94583333,913,943,0,https://data.ny.gov/resource/7kct-peq7.json?alert_id=568938,MTA alert at 17:17 · Some downtown 3 trains were scheduled to terminate at Times Sq.,unknown
+2026-11-25,0,10,0,0,6,0,944,16,0.98333333,944,950,0,https://data.ny.gov/resource/7kct-peq7.json?alert_id=569136,MTA alert at 08:32 · Downtown 3 trips were scheduled to end at 42 St or Chambers St.,unknown
+2026-11-26,0,14,0,0,10,8,928,32,0.96666667,936,938,0,https://data.ny.gov/resource/7kct-peq7.json?alert_id=569464,MTA alert at 12:35 · Downtown 2/3 delays followed police activity at Penn Station.,unknown
+2026-11-27,0,6,0,0,16,0,938,22,0.97708333,944,954,0,,,unknown
+2026-11-28,0,0,0,0,17,0,943,17,0.98229167,943,960,1,https://data.ny.gov/resource/7kct-peq7.json?alert_id=570120,MTA alert at 16:48 · The 3 was suspended north of 96 St. Some 2 trips diverted to the 5.,unknown
+2026-11-29,0,0,0,0,0,18,942,18,0.98125000,960,942,1,https://data.ny.gov/resource/7kct-peq7.json?alert_id=570220,MTA alert at 06:18 · A police assistance call at 96 St delayed downtown 2/3 service.,unknown
+2026-11-30,0,0,0,0,11,10,939,21,0.97812500,949,950,0,,,unknown
+2026-12-01,0,0,0,0,13,0,947,13,0.98645833,947,960,0,,,unknown
+2026-12-02,0,0,0,0,22,0,938,22,0.97708333,938,960,0,,,unknown
+2026-12-03,0,0,0,0,31,19,910,50,0.94791667,929,941,0,,,unknown
+2026-12-04,0,18,0,9,33,58,842,118,0.87708333,900,875,0,,,unknown
+2026-12-05,311,0,0,95,360,39,155,805,0.16145833,194,515,1,,,unknown
+2026-12-06,43,0,0,356,406,28,127,833,0.13229167,155,533,1,,,unknown
+2026-12-07,0,23,0,0,15,0,922,38,0.96041667,922,937,0,,,unknown
+2026-12-08,0,19,0,0,23,0,918,42,0.95625000,918,941,0,,,unknown
+2026-12-09,0,7,0,0,20,0,933,27,0.97187500,940,953,0,,,unknown
+2026-12-10,0,5,0,0,48,0,907,53,0.94479167,912,955,0,,,unknown
+2026-12-11,0,9,0,0,0,0,951,9,0.99062500,960,951,0,,,unknown
+2026-12-12,0,0,0,829,0,4,127,833,0.13229167,131,127,1,,,unknown
+2026-12-13,0,30,0,710,114,0,106,854,0.11041667,122,220,1,,,unknown
+2026-12-14,0,0,0,0,6,4,950,10,0.98958333,954,956,0,,,unknown
+2026-12-15,0,12,0,6,8,16,918,42,0.95625000,934,926,0,,,unknown
+2026-12-16,0,7,0,0,26,0,927,33,0.96562500,927,953,0,,,unknown
+2026-12-17,0,5,0,0,30,0,925,35,0.96354167,925,955,0,,,unknown
+2026-12-18,0,0,0,0,41,0,919,41,0.95729167,919,960,0,,,unknown
+2026-12-19,0,10,0,822,15,0,113,847,0.11770833,113,128,1,,,unknown
+2026-12-20,0,0,0,802,33,17,108,852,0.11250000,125,141,1,,,unknown

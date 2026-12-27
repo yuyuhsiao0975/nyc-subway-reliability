@@ -1,0 +1,7 @@
+segment,metric,estimate,lo95,hi95,resampled_dates,draws,seed
+weekday,mean_min_saved,1.659762,1.572754,1.734075,100,1000,123
+weekday,fraction_faster,0.807107,0.796754,0.816099,100,1000,123
+weekday,p95_local_minus_via_min,-0.183333,-0.517083,0.050000,100,1000,123
+weekday_08,mean_min_saved,2.311435,2.153969,2.459783,100,1000,123
+weekday_08,fraction_faster,0.895363,0.871664,0.915300,100,1000,123
+weekday_08,p95_local_minus_via_min,1.483333,0.833333,2.033333,100,1000,123
