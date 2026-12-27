@@ -1,0 +1,53 @@
+<div class="hero"><div><div class="kicker"><b></b> The research plan &nbsp; / &nbsp; 20 weeks of service</div><h1>What is a faster ride worth?</h1><p>Use the time to leave later, or keep it as a cushion for a deadline.</p></div></div>
+<div class="stack">
+<section class="panel story">
+<div class="kicker">01 &nbsp; The question</div><h2>From Columbia to a 09:00 interview</h2>
+<div class="numbers"><div class="stat"><strong>5,801</strong><span>Paired weekday starts at 08:00–08:59</span></div><div class="stat"><strong>89.5%</strong><span>Faster via 96 St</span></div><div class="stat"><strong>2.31 min</strong><span>Mean saved · 95% interval 2.15–2.46</span></div></div>
+<p>For a 09:00 arrival on the Times Sq platform, the P95 budgets are 23 minutes on the 1 and 21 via 96 St. That gives 08:37 and 08:39. At the earlier 08:35 start, both routes made it on every one of the 20 test weekdays. An important appointment may justify keeping that extra margin.</p>
+<p>If the interview is a nine-minute walk from the platform, aim for 08:51. With another six minutes to reach the first train, the corresponding door times are <strong>08:22 and 08:24</strong>. Walking allowances are your inputs. There is no historical map forecast or promise of on-time arrival.</p>
+<p><a href="#planner" id="example">Load the interview with both walks →</a></p>
+</section>
+<section class="panel story"><div class="kicker">02 &nbsp; Scope and assumptions</div><h2>What a replay represents</h2>
+<p>Each New York minute from 06:00 to 21:59 is a simulated platform arrival on every date from August 3 to December 20, 2026. Across four upper and three lower stations, that gives 1,612,800 starts per direction. The sample contains 100 weekdays including holidays and 40 weekend days.</p>
+<ol>
+<li><strong>Choose the route in advance.</strong> Downtown, board the first 1 and stay aboard or take the first 2 or 3 after the chosen transfer margin. The 72 St option is limited to Times Sq and Penn Station destinations. Uptown, board the first 1 directly or the first 2/3 and connect to the 1 at 96 St.</li>
+<li><strong>Keep the first train.</strong> Missing destination events, waits over an hour after readiness and implausibly fast legs remain unresolved. A missing arrival never triggers a search for a better train.</li>
+<li><strong>Plan backward.</strong> Deduct the exit walk. Test one to 90 whole minutes in reverse order using each possible start’s own hour. Choose the latest that covers the selected empirical percentile, then deduct the entry walk. Withhold that route if fewer than 90% of starts or 20 dates are available.</li>
+<li><strong>Keep the denominators visible.</strong> Percentiles use individual resolved routes. Savings use only matched starts. The risk slider moves both routes to one common platform time. A trip exactly within budget counts as on time.</li>
+</ol>
+<p class="small">The archive reconstructs calls from final feed predictions. Passenger counts, actual doors, station access, train capacity and live disruptions remain unobserved. All times are local to New York.</p></section>
+<section class="panel story"><div class="kicker">03 &nbsp; Seven research questions</div><h2>What the data can answer</h2>
+<ol>
+<li><strong>Which line has the most delays?</strong> Ranking the city would require dated schedules, cancellations and matched trips across the network. This study measures deadline risk on one corridor.</li>
+<li><strong>Which waits are unstable?</strong> Compare four stations by P95, standard deviation and missingness in <a href="#evidence">Backtests</a>. At Columbia on weekday mornings at 08:00, the initial wait has a median of 103 seconds and P95 of about 295 seconds.</li>
+<li><strong>What about weekends?</strong> Only 17,841 of 38,400 starts could be paired. Six days have no usable first departure in the focal replay. A dated notice gives context but cannot explain an individual gap.</li>
+<li><strong>Are peak trips slower?</strong> Local medians for matched weekdays are 18.13 minutes at peak and 18.43 off peak. These numbers cannot measure crowding.</li>
+<li><strong>How much does the transfer save?</strong> In the weekday 08:00 hour a 15, 45 or 90 second minimum at 96 St yields 2.87, 2.31 or 1.63 minutes of average savings.</li>
+<li><strong>Where should I change?</strong> Of 5,794 fully observed starts in that hour, 96 St beat 72 St on 4,167. They tied on 1,624. A switch at 72 St won just three. Waiting over six and up to ten minutes at 96 St cost 2.53 minutes on average across the study. That wait was known only afterward.</li>
+<li><strong>How much time accumulates?</strong> Two hundred morning trips at 08:00 translate to about 7.7 hours saved going downtown. The <a href="#commute">annual calculator</a> reconstructs the other direction independently.</li>
+</ol></section>
+<section class="panel story"><div class="kicker">04 &nbsp; Statistical checks</div><h2>Where the estimates come from</h2>
+<p>The planner uses the first observed duration whose cumulative share reaches 50%, 80% or 95% in a weekday or weekend hour. It uses all 20 weeks. Formal forecasting tests cover Columbia to Times Sq. One minute on a shared train can produce many closely related observations.</p>
+<details><summary>Regression and uncertainty</summary>
+<p>A paired regression estimates 1.47 minutes saved on off-peak weekdays. The weekday peak increment is 0.51 minutes. Peak means 07:00–09:59 or 16:00–18:59. Day-clustered uncertainty and an R² of 0.058 leave substantial unexplained variation. The 95% interval on the morning saving comes from resampling whole dates 1,000 times.</p>
+<div id="ols"></div></details>
+<details><summary>Hourly estimates versus quantile boosting</summary>
+<p>The first 12 weeks train the models and four more validate them. A refit on those 16 weeks precedes the final four-week test. Boosting uses minute and day of week plus a weekend indicator. The table includes all resolved starts in the final period. The planner retains the hourly estimates.</p><div id="models"></div></details>
+<details><summary>Chronology, missingness and sensitivity</summary>
+<p>Six expanding windows revisit the study after the original holdout. They are retrospective robustness checks. Gating keeps withheld plans separate from unknown results. The wider time filter recovers fewer than one percentage point of weekend coverage. Seven evening starts on October 6 imply implausibly short intermediate travel. Removing them leaves the morning estimate unchanged.</p></details>
+</section>
+<section class="panel story"><div class="kicker">05 &nbsp; Project record</div><h2>From the archive to the dashboard</h2>
+<div class="scroll" tabindex="0" role="region" aria-label="Project milestones"><table><thead><tr><th>Stage</th><th>Result</th><th>Evidence</th></tr></thead><tbody>
+<tr><th>D1 · Reproduce</th><td>140 dates, 110,338 matched starts</td><td>Original tests and scorecards</td></tr>
+<tr><th>D2 · Validate</th><td>Six windows, three advice thresholds</td><td>Calibration and deadline tables</td></tr>
+<tr><th>D3 · Audit</th><td>140 hashes match, 89 dates annotated</td><td>Filter checks and calendar</td></tr>
+<tr><th>D4 · Switch</th><td>72 St to Times Sq or Penn</td><td>Same-train comparisons</td></tr>
+<tr><th>D5 · Return</th><td>12 uptown station pairs</td><td>Annual scenarios</td></tr>
+<tr><th>D6 · Explore</th><td>Responsive controls and CSV export</td><td>Four offline views</td></tr>
+<tr><th>D7 · Package</th><td>Static site and project files</td><td>Local tests and publishing guide</td></tr>
+</tbody></table></div>
+<p class="small">The project archive includes Python, SQL, data snapshots, tests, methodology, release notes and a 60-second case summary. Live navigation and a citywide ranking would require new evidence.</p></section>
+<section class="panel story"><div class="kicker">06 &nbsp; Sources</div><h2>Follow the data</h2>
+<p><a href="https://subwaydata.nyc/how-it-works">Subway Data NYC reconstruction</a> · <a href="https://subwaydata.nyc/data-schema">Schema</a> · <a href="https://subwaydata.nyc/programmatic-access">Daily archives</a></p>
+<p><a href="https://api.mta.info/">MTA data</a> · Weekday maps for <a href="https://www.mta.info/maps/subway-line-maps/1-line">1</a>, <a href="https://www.mta.info/maps/subway-line-maps/2-line">2</a> and <a href="https://www.mta.info/maps/subway-line-maps/3-line">3</a> · <a href="https://data.ny.gov/Transportation/MTA-Subway-General-Orders-Beginning-2019/umx2-k5hm">General orders</a> · <a href="https://data.ny.gov/Transportation/MTA-Service-Alerts-Beginning-April-2020/7kct-peq7">Service alerts</a></p></section>
+</div>

@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 490 145" fill="none" aria-hidden="true" focusable="false">
+  <defs>
+    <pattern id="sky-glass" width="4" height="5" patternUnits="userSpaceOnUse">
+      <path stroke="#aaa99e" stroke-width=".65" d="M1 0v5M0 4.5h4"/>
+    </pattern>
+    <pattern id="sky-brick" width="5" height="6" patternUnits="userSpaceOnUse">
+      <path stroke="#888980" stroke-width="1.4" d="M2 1v2.8"/>
+      <path stroke="#b6b5a9" stroke-width=".55" d="M.6 4h2.8"/>
+    </pattern>
+    <pattern id="sky-flutes" width="3" height="6" patternUnits="userSpaceOnUse">
+      <path stroke="#75776f" stroke-width=".75" d="M1 0v6"/>
+      <path stroke="#a5a59a" stroke-width=".5" d="M1 2h1.7"/>
+    </pattern>
+    <pattern id="sky-shade" width="3.8" height="3.8" patternUnits="userSpaceOnUse">
+      <path stroke="#939488" stroke-width=".62" d="M0 3.8 3.8 0M-1 1 1-1M2.8 4.8l2-2"/>
+    </pattern>
+    <g id="sky-tank" stroke="#595b54" stroke-width=".85" stroke-linejoin="round">
+      <path d="M1 21 3 13 12 21 10 13 2 21M7 13v8"/>
+      <path fill="#f6f5f0" d="M1 4h11v10H1z"/>
+      <path fill="url(#sky-shade)" d="M6 4h6v10H6z"/>
+      <path d="M1 7h11M1 11h11M3 4v10M5 4v10" stroke-width=".6"/>
+      <path fill="#50524f" d="M0 4 6.5.5 13 4Z"/>
+    </g>
+    <g id="sky-bay" stroke="#393b37" stroke-linejoin="round">
+      <path stroke-width="1.05" d="M0 0 17 10 34 0 51 10 68 0M0 10 17 0 34 10 51 0 68 10"/>
+      <path stroke-width=".6" d="M17 0v10M34 0v10M51 0v10"/>
+      <path fill="#676861" stroke-width=".7" d="M0 10h24l7 4v9h6v-9l7-4h24M34 15v8"/>
+      <path stroke-width="1.1" d="M24 11 31 19M44 11 37 19M29 14h10"/>
+    </g>
+    <g id="sky-door">
+      <rect width="9.4" height="14.5" y="1.5" rx=".7" fill="#c62f24" stroke="#a6261d" stroke-width=".65"/>
+      <path stroke="#f8b9a7" stroke-width=".55" d="M4.7 2v14"/>
+      <path stroke="#99281e" stroke-width=".65" d="M0 16h9.4"/>
+      <g fill="#fff9ee">
+        <rect x="1" y="3" width="2.85" height="6" rx=".7"/>
+        <rect x="5.55" y="3" width="2.85" height="6" rx=".7"/>
+      </g>
+    </g>
+    <g id="sky-pane" fill="#fffcf4">
+      <rect y="3" width="7" height="6.3" rx="1"/>
+      <rect x="8.3" y="3" width="7" height="6.3" rx="1"/>
+    </g>
+    <g id="sky-car">
+      <g fill="#262924">
+        <path d="M1 14h90v4H1zM12 16h14v3H12zM65 16h14v3H65zM30 16h28v3H30z"/>
+        <circle cx="11" cy="18" r="2.4"/><circle cx="23" cy="18" r="2.4"/>
+        <circle cx="68" cy="18" r="2.4"/><circle cx="80" cy="18" r="2.4"/>
+      </g>
+      <path d="M1 1 5-1h82l4 2" fill="#8a8a80"/>
+      <path d="M9-1v-1.3h18V-1M65-1v-1.3h18V-1" fill="#6e7069"/>
+      <rect width="92" height="16.5" rx="1.9" fill="#dc3529"/>
+      <path stroke="#f27d64" stroke-width=".65" d="M1 1h90M1 13.6h90"/>
+      <path stroke="#a92d23" stroke-width=".7" d="M1 16h90"/>
+      <use href="#sky-door" x="4"/><use href="#sky-door" x="29"/><use href="#sky-door" x="54"/><use href="#sky-door" x="79"/>
+      <use href="#sky-pane" x="13.6" transform="translate(1 0) scale(.955 1)"/>
+      <use href="#sky-pane" x="39" transform="translate(2.2 0) scale(.955 1)"/>
+      <use href="#sky-pane" x="64" transform="translate(3.3 0) scale(.955 1)"/>
+    </g>
+  </defs>
+  <g stroke="#c7c6ba" stroke-width=".7" stroke-linejoin="round">
+    <path fill="#eeede6" d="M12 105V87h8v-9h11v-9h12v5h11V59h13v17h19V54h23v8h10V48h20v14h8V50h6v-5h9v5h6v11h12v17h14V57h17v-7h19v17h13V40h13v-6h5v6h7v29h9V53h17v25h29V60h7v-9h11v-6h6v6h8v28h7V58h20v11h11V44h21v14h9V33h16v35h7V56h16v15h10v10h9v24Z"/>
+    <path d="M28 72v-9m30 11V53m4 20V59m90-17h11m39 14V43m49-2v-9m139 10V26m42 26V37M24 81h5M351 54h24M391 39h13"/>
+    <path fill="url(#sky-glass)" opacity=".55" d="M120 50h17v35h-17zM148 54h17v35h-17zM212 52h17v31h-17zM244 42h21v41h-21zM353 60h18v25h-18zM384 46h19v32h-19zM414 36h14v48h-14z"/>
+  </g>
+  <g stroke="#878980" stroke-width=".85" stroke-linejoin="round" fill="#f6f5f0">
+    <path d="M33 104V81h22V69h20v35ZM82 103V51h4V39h5V29h13v10h6v12h4v53Z"/>
+    <path d="M90 29h15M97 29V16M93 29v-5h7v5M81 51h34M85 39h25M86 43h22"/>
+    <path fill="url(#sky-flutes)" d="M87 53h21v45H87zM93 31h9v8h-9z"/>
+    <path fill="url(#sky-shade)" d="M104 39h6v12h4v38h-10z"/>
+    <path fill="url(#sky-brick)" d="M36 84h17v15H36zM57 71h15v29H57z"/>
+    <path d="M113 104V67h29v37M111 67h33m-31 3h29"/>
+    <path fill="url(#sky-brick)" d="M116 72h23v28h-23z"/>
+    <path d="M174 100V49h3V39h5V29h19v10h5v10h3v51Z"/>
+    <path d="M182 32h19m-16-3v-5h12v5m-6-5V11m4 13v-6m-16 21h26m-32 10h37"/>
+    <path fill="url(#sky-flutes)" d="M178 52h24v40h-24zM184 35h14v13h-14z"/>
+    <path fill="url(#sky-shade)" d="M201 39h5v10h3v40h-8z"/>
+    <path d="M216 101V70h28v31M221 69v-4h10v4m10-1V56"/>
+    <path fill="url(#sky-glass)" d="M219 73h22v27h-22z"/>
+    <path d="M338 102V69h23V54h9v-5h18v5h6v48Z"/>
+    <path fill="url(#sky-brick)" d="M341 72h17v22h-17zM365 58h26v39h-26z"/>
+    <path d="M360 54h35m-34 3h33m-11-8V37M376 49v-6"/>
+    <path d="M432 103V65h26v13h14v25Z"/>
+    <path fill="url(#sky-glass)" d="M435 68h20v29h-20z"/>
+  </g>
+  <g stroke="#555951" stroke-width=".95" stroke-linejoin="round" fill="#f6f5f0">
+    <path d="M285 103V62h5V45h4V30h5v-8h3v-8h4v8h3v8h5v15h4v17h5v41Z"/>
+    <path d="M304 14V2m-2 10h4m-5 7h6m-9 5h12m-17 6h22m-26 15h30m-35 17h40"/>
+    <path fill="url(#sky-flutes)" d="M298 33h12v52h-12zM292 48h4v37h-4zM312 48h4v37h-4z"/>
+    <path fill="url(#sky-shade)" d="M312 32h2v13h4v17h5v28h-5V62h-3V45h-3Z"/>
+    <path d="M300 27h8m-4-3v6m-17 36v20m34-20v20" stroke-width=".65"/>
+  </g>
+  <use href="#sky-tank" x="121" y="46"/>
+  <use href="#sky-tank" x="406" y="46"/>
+  <g stroke="#6e7067" stroke-width="1" fill="#f6f5f0">
+    <path d="M59 106V79h32v27M145 105V72h8V62h15v10h7v33M253 103V67h28v36M398 105V67h32v38"/>
+    <path fill="url(#sky-brick)" stroke="none" d="M61 82h28v19H61zM149 75h22v26h-22zM255 70h24v31h-24zM400 70h28v31h-28z"/>
+    <path d="M58 79h34m51-7h34m74-5h32m113 0h36m-177 3h24M264 66v-6h10v6"/>
+  </g>
+  <g stroke="#898d81" stroke-width=".9" stroke-linecap="round">
+    <path d="M32 47q3-1 5 2 2-3 5-3m7-9q2 0 4 2 1-3 4-3m291-17q3-1 5 2 2-3 5-3m-25 9q2 0 4 2 1-3 4-3"/>
+  </g>
+  <g stroke="#888b80" stroke-width=".8" fill="#f6f5f0">
+    <path d="M7 116V98h21v-9h30v27M419 116V91h32v8h26v17"/>
+    <path fill="url(#sky-brick)" stroke="none" d="M9 100h17v16H9zM30 92h25v24H30zM425 93h24v23h-24zM453 102h22v14h-22z"/>
+    <path d="M5 98h24m422 1h28"/>
+  </g>
+  <g transform="translate(0 96)">
+    <path stroke="#30322c" stroke-width="2" d="M45 12h362"/>
+    <use href="#sky-car" x="37"/>
+    <use href="#sky-car" x="132"/>
+    <use href="#sky-car" x="227"/>
+    <use href="#sky-car" x="322"/>
+    <path fill="#dc3529" d="M412 0h19q4 0 6 5l3 8q1 3-2 3h-26Z"/>
+    <path fill="#262926" d="M429 2h5l4 8h-7Z"/>
+    <path fill="#faf8ee" d="M431 3h2l2.4 5h-3.2Z"/>
+    <rect x="415" y="3" width="9.6" height="6.4" fill="#fffaf1" rx="1"/>
+    <circle cx="436.7" cy="12.6" r="1.35" fill="#ffefaf"/>
+    <path fill="#282a26" d="M412 16h28l-2 2h-26Z"/>
+    <circle cx="422" cy="18" r="2.4" fill="#252823"/>
+    <path fill="#222520" d="M37 3h2v6h-2Z"/>
+  </g>
+  <g transform="translate(7 121)">
+    <use href="#sky-bay"/><use href="#sky-bay" x="68"/><use href="#sky-bay" x="136"/>
+    <use href="#sky-bay" x="204"/><use href="#sky-bay" x="272"/><use href="#sky-bay" x="340"/><use href="#sky-bay" x="408"/>
+    <path stroke="#30322d" stroke-width="1.1" d="M-6-4.5h488M-5 10h486"/>
+    <path fill="#30322d" d="M-5-3h486v3H-5z"/>
+    <path stroke="#74756c" stroke-width=".8" d="M-1 12h478M0-1.4h476" stroke-dasharray="2 3"/>
+  </g>
+</svg>

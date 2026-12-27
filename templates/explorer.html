@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f6f5f0">
+<title>Subway Lab · The 96 St decision</title>
+<meta name="description" content="Explore 140 days of train service on Manhattan’s West Side. Compare the 1 and the 2/3, replay a deadline, and check missing dates.">
+<style>{{style.css}}</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap mast">
+<a href="#planner" class="brand" aria-label="Subway Lab, home"><span class="dots"><i>1</i><i>2</i><i>3</i></span>Subway Lab</a>
+<nav aria-label="Explore the study"><a href="#planner">Trip planner</a><a href="#evidence">Backtests</a><a href="#commute">Annual commute</a><a href="#study">Study plan</a></nav>
+<button class="plain export" id="export" aria-label="Download data as CSV"><svg width="17" height="17" viewBox="0 0 20 20" fill="none" aria-hidden="true" stroke="currentColor" stroke-width="1.8"><path d="M10 2v11m-4-4 4 4 4-4M3 12v5h14v-5"/></svg> <span>Export CSV</span></button></div></header>
+<main id="main" class="wrap" tabindex="-1">
+<noscript>Enable JavaScript to explore the offline study.</noscript>
+<section id="planner" class="view">
+<div class="hero">
+<div><div class="kicker"><b></b> Manhattan’s West Side &nbsp; / &nbsp; Aug 3 – Dec 20, 2026</div>
+<h1 id="headline">Stay on the 1 or switch at 96 St?</h1>
+<p>Work back from your deadline using 140 days of historical train data.</p></div>
+<div class="art" aria-hidden="true">{{skyline.svg}}</div>
+</div>
+<form id="trip" class="panel config" autocomplete="off">
+<div class="fields">
+<label>From<select id="from"></select></label>
+<button type="button" id="reverse" title="Reverse direction" aria-label="Reverse direction"><svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.65" aria-hidden="true"><path d="M2 6h15l-4-4M18 14H3l4 4"/></svg></button>
+<label>To<select id="to"></select></label>
+<label>Day<select id="day"><option>Monday</option><option selected>Tuesday</option><option>Wednesday</option><option>Thursday</option><option>Friday</option><option>Saturday</option><option>Sunday</option></select></label>
+<label>Arrive by · NY<input id="deadline" type="time" required step="60" min="08:00" max="21:59" value="09:00"></label>
+<label>Plan for<select id="level"><option value="0">Typical · P50</option><option value="1">Extra time · P80</option><option value="2" selected>Cautious · P95</option></select></label>
+</div>
+<div class="between options"><button type="button" id="showMore" class="plain" aria-controls="more" aria-expanded="false"><svg width="17" height="17" viewBox="0 0 20 20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M2 6h5m4 0h7M2 14h9m4 0h3"/><circle cx="9" cy="6" r="2.2"/><circle cx="13" cy="14" r="2.2"/></svg>Walking &amp; transfer <span id="settings"></span><span class="chev">⌄</span></button><button type="button" id="reset" class="text">Reset</button></div>
+<div hidden id="more"><div class="inline">
+<label>Door to platform · min<input type="number" id="entry" required min="0" max="45" value="0"></label>
+<label>Exit to destination · min<input type="number" id="exit" required min="0" max="30" value="0"></label>
+<label>Transfer station<select id="change"><option value="96">96 St</option><option value="72">72 St</option></select></label>
+<label>Connection minimum<select id="cross"><option value="15">15 seconds</option><option value="45" selected>45 seconds</option><option value="90">90 seconds</option></select></label></div>
+<p class="small">Include stairs and check-in in your walking times. Changing at 72 St is available downtown to Times Sq or Penn Station.</p></div>
+</form>
+<p id="error" role="alert" hidden></p>
+<div class="layout">
+<div class="stack" id="result">
+<section class="panel dark" aria-live="polite" aria-atomic="true">
+<div class="between"><h2 id="timeLabel"></h2><span class="chip" id="mode"></span></div>
+<div id="times" class="clocks"></div>
+<div class="advice" id="advice"></div>
+</section>
+<section class="panel risk">
+<div class="between"><h2>What if I allow <span id="budgetText"></span>?</h2><span class="small" id="riskHour"></span></div>
+<input aria-label="Minutes allowed for subway travel" id="budget" type="range" min="5" max="60" value="20"><div class="scale"><span>5 min</span><span>60 min</span></div>
+<div id="risks" aria-live="polite"></div><p class="small" id="riskNote"></p></section>
+</div>
+<aside class="panel mapbox"><div class="between"><h2>West Side</h2><button id="direction" class="text" title="Reverse direction"></button></div>
+<svg id="map" viewBox="0 0 360 412" role="group" aria-label="West Side subway diagram. Select a station to change your trip."></svg>
+<div class="mapnote small">Solid line for the 1, dashed for the 2/3. Choose a bold stop to update the trip. Schematic only.</div></aside>
+</div>
+<div id="extras" class="stack">
+<section class="panel">
+<div class="between"><div><div class="kicker">Same platform start</div><h2 id="compareTitle">Compare routes</h2></div><span id="comparisonHour" class="chip light"></span></div>
+<div id="pairStats"></div><div id="routes"></div><p class="small" id="routeNote"></p>
+</section>
+<div class="twocol"><section class="panel"><h2>How much time to allow</h2><div id="quantiles"></div><p class="small" id="qNote"></p></section>
+<section class="panel"><div class="between"><h2>Travel time by hour</h2><span id="percentile" class="chip light"></span></div>
+<div id="trend"></div><details><summary>Hourly values and completeness</summary><div id="hourValues"></div></details></section></div>
+</div>
+<div class="crosslink"><div><h2>Can you spend the time you save?</h2><p>The 09:00 case compares both routes at the same start, then lets each leave at its own time.</p></div><a href="#evidence">See the backtest →</a></div>
+</section>
+<section id="evidence" class="view" hidden>
+<div class="hero"><div><div class="kicker"><b></b> Columbia → Times Sq &nbsp; / &nbsp; 45-second connection</div><h1>Does leaving later pay off?</h1>
+<p>Fixed research case. Your planner selections do not change these results.</p></div></div>
+<div class="stack">
+<div class="twocol"><section class="panel dark"><div class="kicker">The 09:00 interview &nbsp; / &nbsp; Nov 23 – Dec 20</div><h2 class="large">Two minutes saved.<br>Two missed deadlines.</h2>
+<p>At 08:37 the local arrived on time on all 20 test weekdays. The 96 St transfer allowed an 08:39 start and made it on 18 days. Starting at 08:35 got both routes there on all 20 days.</p>
+<p class="small">We fitted the P95 rules on the first 16 weeks. Each day changes this small test by five percentage points.</p></section>
+<section class="panel"><div class="between"><h2>Same start, same train</h2><button class="text" id="allStarts" aria-expanded="false">All minutes</button></div><div id="matched"></div>
+<p class="small">On time / known weekdays at each start. Both strategies board the same 1. Equal starts isolate the choice to switch.</p></section></div>
+<section class="panel"><div class="between"><h2>Testing each departure rule</h2><label>Deadline set<select id="goalSet"><option value="all">All 56 daily goals</option><option value="single">09:00 down · 18:00 up</option></select></label></div>
+<div id="deadlines"></div><p class="small">All goals run from 08:00 through 21:45 at 15-minute steps, on 20 weekdays. Bounds count unknown trips first as late, then on time. The 72 St and uptown analyses revisit the same dates retrospectively. The first two rows preserve the original test.</p></section>
+<section class="panel">
+<div class="kicker">Six expanding windows &nbsp; / &nbsp; Retrospective checks</div>
+<h2>How close did the estimates come?</h2>
+<p>Train on eight weeks, test the next two, then add those weeks to the history. Each point measures how often a trip fit the predicted time before rounding.</p>
+<div class="inline">
+<label>Day type<select id="segment"><option value="weekday">Weekdays</option><option value="weekend">Weekends</option></select></label>
+<label>Predictor<select id="model"><option value="hour_table">Empirical hourly table</option><option value="quantile_gbm">Quantile boosting</option></select></label>
+<label>Target<select id="target"><option value="0.5">P50</option><option value="0.8">P80</option><option value="0.95" selected>P95</option></select></label>
+</div><div id="calChart"></div><div id="calCaption"></div><details><summary>Fold metrics, loss and bounds</summary><div id="calData"></div></details>
+<hr>
+<div class="between"><h2>When should the planner stay silent?</h2>
+<label>Minimum completeness<select id="gate"><option value="raw">No filter</option><option value="85">85% + 20 dates</option><option value="90" selected>90% + 20 dates</option><option value="95">95% + 20 dates</option></select></label></div>
+<p>The deadline test uses the hourly table and whole minutes. It checks the selected start hour against prior data. Each route can withhold advice independently.</p>
+<div id="gateData" aria-live="polite"></div><details><summary>Deadline results by fold</summary><div id="foldData"></div></details>
+</section>
+<section class="panel"><div class="kicker">Data quality &nbsp; / &nbsp; August – December 2026</div><h2>Where the replay breaks down</h2>
+<p>Both outcomes were available for 96.4% of weekday starts and 46.5% of weekend starts. Select a date to see what was missing.</p>
+<label id="monthPicker">Month<select id="monthChoice"><option>August</option><option>September</option><option selected>October</option><option>November</option><option>December</option></select></label><div id="calendar"></div><div class="small legend"><span><i class="c0"></i>0%</span><span><i class="c1"></i>Below 50%</span><span><i class="c2"></i>50 to &lt;90%</span><span><i class="c3"></i>90% or more</span> of starts paired</div>
+<div id="dateInfo" aria-live="polite"></div>
+<details><summary>What changed under a wider filter?</summary><p>Expanding the accepted feed lag from −90…300 to −180…600 seconds adds 1,200 pairs and loses 351 as train choices change. The original screen remains the baseline.</p><div id="fresh"></div></details>
+</section>
+<section class="panel"><h2>Waits at the four downtown origins</h2>
+<div class="inline"><label>Day type<select id="waitDay"><option value="0">Weekdays</option><option value="1">Weekends</option></select></label><label>Wait metric<select id="waitMetric"><option value="p95">P95 · seconds</option><option value="std">Standard deviation · seconds</option><option value="missing">Missing starts · %</option></select></label></div>
+<div id="waitMap"></div><p class="small">Darker cells mean higher values. Waits start on the platform and exclude riding time. Missing departures can lengthen a measured wait.</p></section>
+</div></section>
+<section id="commute" class="view" hidden>
+<div class="hero"><div><div class="kicker"><b></b> Weekday scenario &nbsp; / &nbsp; Separate directional replays</div><h1>What adds up over a year?</h1><p>Compare local rides with changing trains on the same platform minutes. Set your own schedule.</p></div></div>
+<div class="stack">
+<form id="annual" class="panel" autocomplete="off">
+<div class="inline"><label>Home station<select id="home"></select></label><label>Work station<select id="work"></select></label>
+<label>Commute days<input id="days" type="number" min="1" max="366" value="200" required></label>
+<label>Include<select id="legs"><option value="both">Both directions</option><option value="out">Downtown only</option><option value="back">Uptown only</option></select></label></div>
+<div class="leg" id="out"><h3>Downtown · Home to work</h3><div class="inline">
+<label>Platform start hour<select id="outHour"></select></label><label>Switch at<select id="outSwitch"><option value="via">96 St</option><option value="alt">72 St</option></select></label>
+<label>Walk in · min<input type="number" required min="0" max="90" value="6" id="outIn"></label><label>Walk out · min<input type="number" required min="0" max="90" value="9" id="outExit"></label>
+</div></div>
+<div class="leg" id="back"><h3>Uptown · Work to home</h3><div class="inline">
+<label>Platform start hour<select id="backHour"></select></label><label>Switch at<select disabled><option>96 St</option></select></label>
+<label>Walk in · min<input type="number" min="0" max="90" value="9" required id="backIn"></label><label>Walk out · min<input type="number" min="0" max="90" value="6" required id="backExit"></label>
+</div></div>
+<div class="inline leg"><label>Minimum connection on each trip<select id="annualCross"><option value="15">15 seconds</option><option value="45" selected>45 seconds</option><option value="90">90 seconds</option></select></label><button type="button" class="text" id="importTrip">Use planner stations and walks</button></div>
+</form>
+<div class="panel dark" id="annualResult" aria-live="polite"></div>
+<section class="panel"><h2>Where the hours come from</h2><div id="annualTable"></div>
+<p class="small">Hours equal the sum of paired mean trip times and fixed walks, multiplied by your commute days. The same walks apply to both options. Each direction needs at least 90% matched starts and 20 dates. This scenario assumes the observed service distribution repeats across your year.</p></section>
+<section class="panel" id="homePanel"><div class="between"><h2>Four home stations, one work deadline</h2>
+<label>Arrive at work · NY<input id="workGoal" type="time" min="08:00" max="21:59" step="60" value="09:00" required></label></div>
+<p id="homeCaption" class="small"></p>
+<div id="homeComparison" aria-live="polite"></div>
+<details><summary>Adjust the walk to each home station</summary>
+<div class="inline">
+<label>125 St · min<input type="number" id="extra116" min="0" max="90" value="6" required></label>
+<label>Columbia · min<input type="number" id="extra117" min="0" max="90" value="6" required></label>
+<label>110 St · min<input type="number" id="extra118" min="0" max="90" value="6" required></label>
+<label>103 St · min<input type="number" id="extra119" min="0" max="90" value="6" required></label>
+<button type="button" id="equalWalk" class="text">Use downtown entry for all</button></div></details>
+</section>
+</div></section>
+<section id="study" class="view" hidden>{{study.html}}</section>
+</main>
+<footer><div class="wrap between"><div><strong>Subway Lab</strong> &nbsp; · &nbsp; Independent historical study<br>New York local time. Check <a href="https://www.mta.info/">MTA service</a> before travel.</div>
+<div>Data from <a href="https://subwaydata.nyc/">Subway Data NYC</a> and the <a href="https://api.mta.info/">MTA</a><br><a href="#study">Methods &amp; sources</a> &nbsp; · &nbsp; <button class="text" id="top">Back to top ↑</button></div></div></footer>
+<dialog id="downloads" aria-labelledby="downloadTitle"><div class="between"><h2 id="downloadTitle">Export data</h2><button class="text" id="close">Close ×</button></div><p>Download a snapshot of the current analysis or a study table.</p><div id="files"></div></dialog>
+<script type="application/json" id="data">__PAYLOAD__</script>
+<script>{{planner.js}}</script>
+<script>{{research.js}}</script>
+</body></html>
